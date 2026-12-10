@@ -2,8 +2,8 @@ class Solution:
     def arrangeCoins(self, n: int) -> int:
         i=1
         while True:
-            n-=i
-            if n<0:
-                return i-1
-            else:
+            x=i**2+i
+            if (x/2)<=n:
                 i+=1
+            else:
+                return i-1
